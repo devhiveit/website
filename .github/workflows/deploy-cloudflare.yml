@@ -22,7 +22,7 @@ jobs:
   deploy:
     # Prereleases don't go to production
     if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     env:
       TAG: ${{ github.event.release.tag_name || inputs.tag }}
     steps:
@@ -44,8 +44,7 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 26
-          check-latest: true
+          node-version: 26.15.1
 
       - name: Install pinned wrangler
         working-directory: .github/cloudflare
