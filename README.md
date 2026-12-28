@@ -59,7 +59,7 @@ Two targets, both automatic:
 Canonical, Open Graph, `robots.txt` and `sitemap.xml` URLs point at `https://devhiveit.com/`, so search engines treat the GitHub Pages copy as a mirror. The 404 page's `<base href="/website/">` is for GitHub Pages; `make dist` rewrites it for the domain root.
 
 ## Contact details on site
-- Email: devhiveit@gmail.com
+- Email: hello@devhiveit.com
 - Location: IFZA Business Park, DDP, Dubai, UAE
 - No phone or LinkedIn listed by request
 
